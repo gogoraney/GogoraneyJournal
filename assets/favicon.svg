@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="고라니 파비콘">
+  <!-- 흰색 배경 -->
+  <rect width="64" height="64" rx="10" fill="#ffffff"/>
+  <g transform="translate(32,34) scale(0.19) translate(-150,-160)">
+    <g fill="#e8a866" stroke="#2b2017" stroke-width="6" stroke-linejoin="round">
+      <path d="M118 150 C70 120 60 70 70 50 C95 60 130 95 150 130 Z"/>
+      <path d="M182 150 C230 120 240 70 230 50 C205 60 170 95 150 130 Z"/>
+      <circle cx="150" cy="175" r="92"/>
+    </g>
+    <circle cx="116" cy="160" r="13" fill="#2b2017"/>
+    <circle cx="184" cy="160" r="13" fill="#2b2017"/>
+    <circle cx="150" cy="200" r="20" fill="#2b2017"/>
+    <path d="M132 210 C118 206 108 212 104 222" fill="none" stroke="#2b2017" stroke-width="4" stroke-linecap="round"/>
+    <path d="M168 210 C182 206 192 212 196 222" fill="none" stroke="#2b2017" stroke-width="4" stroke-linecap="round"/>
+    <path d="M140 216 C138 235 138 250 142 256 C146 250 146 232 145 218 Z" fill="#fff" stroke="#2b2017" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M160 216 C162 235 162 250 158 256 C154 250 154 232 155 218 Z" fill="#fff" stroke="#2b2017" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+</svg>
